@@ -1,2 +1,2 @@
 # diary-app
-Diary application built using C#
+Diary application built using C# / MVC
